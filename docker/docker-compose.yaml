@@ -12,6 +12,7 @@ services:
     image: netty:default
     depends_on: [runtime-setup]
     environment:
+      - CI
       - GPG_KEYNAME
       - GPG_PASSPHRASE
       - GPG_PRIVATE_KEY
